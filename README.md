@@ -159,8 +159,6 @@ SERPAPI_KEY=your_serp_key
 
 In this project, I focused on several core features that make Perplexity-Lite a powerful AI-assisted search application:
 
-## Core Features: Implementation Details & Rationale
-
 ### 1. Search & Knowledge Pipeline
 
 The pipeline in `src/app/api/ask/route.ts` orchestrates multiple asynchronous processes that transform a user query into a comprehensive answer. It begins by initiating a web search via SerpAPI while simultaneously setting up the streaming infrastructure. Once search results arrive, the system extracts URLs and passes them to the content extraction module in `scrape.ts`. 
