@@ -2,7 +2,7 @@
 
 A minimal, clean clone of Perplexity: users enter a query, the app performs a web search, scrapes the top results, and generates an AI answer with inline numeric citations and a reference list.
 
-## ✨ Features
+## Features
 
 * **One‑box search interface**: Clean, simple query input with Enter‑to‑search functionality.
 * **AI-powered answers**: Generates comprehensive answers using OpenAI's GPT models.
